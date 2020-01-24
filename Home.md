@@ -20,12 +20,12 @@ Table of Contents
       * [demonnic.Stopwatch:disablePersistence()](#demonnicstopwatchdisablepersistence)
 
 # demonnic.Stopwatch
+---
 
 With the new stopwatch functionality in Mudlet 4.4 I want to wrap it in a stopwatch object for use in some of my scripts. I also added a little bit of functionality.
 
-# Functions!
-
 ## demonnic.Stopwatch:new(options)
+---
 
 Creates and returns a new stopwatch. Options is a table, with the following valid options
 ```lua
@@ -37,6 +37,8 @@ options = {
 ```
 
 ### examples
+---
+
 ```lua
 -- creates a stopwatch with the name 'testwatch'
 myTestWatch = demonnic.Stopwatch:new({name = "testwatch"})
@@ -46,22 +48,27 @@ secondTestWatch = demonnic.Stopwatch:new({name = "testwatch2", startAt = -10})
 ```
 
 ## demonnic.Stopwatch:start()
+---
 
 Starts the stopwatch
 
 ## demonnic.Stopwatch:stop()
+---
 
 Stops the stopwatch
 
 ## demonnic.Stopwatch:reset()
+---
 
 Resets the stopwatch to 0
 
 ## demonnic.Stopwatch:adjust(time)
+---
 
 Adjusts the time on the stopwatch by `time` seconds
 
 ## demonnic.Stopwatch:getTime(format)
+---
 
 Returns the time from the stopwatch. If format is omitted or passed as "" it will return the stopwatch time in seconds.milliseconds format, just like getStopWatchTime() does. Alternately, you can pass a format string kind of like getTime() for Mudlet, with the following replacements:
 
@@ -77,6 +84,7 @@ Returns the time from the stopwatch. If format is omitted or passed as "" it wil
 ```
 
 ### examples
+---
 
 ```lua
 mySW:getTime()
@@ -87,10 +95,12 @@ mySW:getTime("hh:MM:ss:mm")
 ```
 
 ## demonnic.Stopwatch:getTimeTable()
+---
 
 Wrapper for getStopWatchBrokenDownTable(timerID)
 
 ### example
+---
 
 ```lua
 mySW:getTimeTable()
@@ -107,10 +117,12 @@ mySW:getTimeTable()
 ```
 
 ## demonnic.Stopwatch:getExpandedTable()
+---
 
 Returns the expanded table which represents the timer, as seen in the output of getTimers(). 
 
 ### example
+---
 
 ```lua
 mySW:getExpandedTable()
@@ -132,13 +144,16 @@ mySW:getExpandedTable()
 ```
 
 ## demonnic.Stopwatch:isRunning()
+---
 
 Returns true if the timer is running, false if it is not.
 
 ## demonnic.Stopwatch:enablePersistence()
+---
 
 Enables persistence on the stopwatch
 
 ## demonnic.Stopwatch:disablePersistence()
+---
 
 Disables persistence on the stopwatch
