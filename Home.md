@@ -126,7 +126,7 @@ mySW:getTimeTable()
 ## demonnic.Stopwatch:getExpandedTable()
 ---
 
-Returns the expanded table which represents the timer, as seen in the output of getTimers(). 
+Returns the expanded table which represents the timer, as seen in the output of getStopWatches(). 
 
 ### example
 ---
