@@ -1,3 +1,24 @@
+Table of Contents
+=================
+
+   * [demonnic.Stopwatch](#demonnicstopwatch)
+   * [Functions!](#functions)
+      * [demonnic.Stopwatch:new(options)](#demonnicstopwatchnewoptions)
+         * [examples](#examples)
+      * [demonnic.Stopwatch:start()](#demonnicstopwatchstart)
+      * [demonnic.Stopwatch:stop()](#demonnicstopwatchstop)
+      * [demonnic.Stopwatch:reset()](#demonnicstopwatchreset)
+      * [demonnic.Stopwatch:adjust(time)](#demonnicstopwatchadjusttime)
+      * [demonnic.Stopwatch:getTime(format)](#demonnicstopwatchgettimeformat)
+         * [examples](#examples-1)
+      * [demonnic.Stopwatch:getTimeTable()](#demonnicstopwatchgettimetable)
+         * [example](#example)
+      * [demonnic.Stopwatch:getExpandedTable()](#demonnicstopwatchgetexpandedtable)
+         * [example](#example-1)
+      * [demonnic.Stopwatch:isRunning()](#demonnicstopwatchisrunning)
+      * [demonnic.Stopwatch:enablePersistence()](#demonnicstopwatchenablepersistence)
+      * [demonnic.Stopwatch:disablePersistence()](#demonnicstopwatchdisablepersistence)
+
 # demonnic.Stopwatch
 
 With the new stopwatch functionality in Mudlet 4.4 I want to wrap it in a stopwatch object for use in some of my scripts. I also added a little bit of functionality.
@@ -23,6 +44,22 @@ myTestWatch = demonnic.Stopwatch:new({name = "testwatch"})
 -- creates a stopwatch with the name 'testwatch2' that starts at -10 seconds
 secondTestWatch = demonnic.Stopwatch:new({name = "testwatch2", startAt = -10})
 ```
+
+## demonnic.Stopwatch:start()
+
+Starts the stopwatch
+
+## demonnic.Stopwatch:stop()
+
+Stops the stopwatch
+
+## demonnic.Stopwatch:reset()
+
+Resets the stopwatch to 0
+
+## demonnic.Stopwatch:adjust(time)
+
+Adjusts the time on the stopwatch by `time` seconds
 
 ## demonnic.Stopwatch:getTime(format)
 
@@ -53,6 +90,22 @@ mySW:getTime("hh:MM:ss:mm")
 
 Wrapper for getStopWatchBrokenDownTable(timerID)
 
+### example
+
+```lua
+mySW:getTimeTable()
+--[==[ returned
+{
+  minutes = 20,
+  negative = false,
+  milliSeconds = 866,
+  hours = 1,
+  days = 0,
+  seconds = 18
+}
+--]==]
+```
+
 ## demonnic.Stopwatch:getExpandedTable()
 
 Returns the expanded table which represents the timer, as seen in the output of getTimers(). 
@@ -77,3 +130,15 @@ mySW:getExpandedTable()
   isRunning = true
 }--]==]
 ```
+
+## demonnic.Stopwatch:isRunning()
+
+Returns true if the timer is running, false if it is not.
+
+## demonnic.Stopwatch:enablePersistence()
+
+Enables persistence on the stopwatch
+
+## demonnic.Stopwatch:disablePersistence()
+
+Disables persistence on the stopwatch
