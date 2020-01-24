@@ -27,7 +27,7 @@ Table of Contents
 With the new stopwatch functionality in Mudlet 4.4 I want to wrap it in a stopwatch object for use in some of my scripts. I also added a little bit of functionality.
 
 ## Installation
-Download the latest xml or mpackage from the [Releases](https://github.com/demonnic/stopwatches/releases) page, and install it using the Mudlet package manager.
+Download the latest xml or mpackage from the [Releases](https://github.com/demonnic/stopwatches/releases) page, and install it using the Mudlet package manager. Requires Mudlet 4.4.0+
 
 # Functions!
 
